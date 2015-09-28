@@ -1,3 +1,3 @@
 Welcome to the Jfire wiki!
 
-benchmarks
+[matrix mult benchmark](https://github.com/Pascal-J/Jfire/wiki/benchmarks)
