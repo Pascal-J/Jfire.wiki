@@ -7,7 +7,7 @@ On GPU matrix multiply, the breakeven is around 128x128 array size.  But perform
 Lazy evaluation!  If you have J code to run that doesn't depend on any Arrayfire computation, then it can run simultaneously to the Arrayfire computation.  For instance I can make 5k-12k matmul calls (of any size) per second to CPU, and 9k-13k matmul calls/sec to GPU.
 
 Disadvantages:  
-low end GPUs are unlikely to support double precision floating point.  Although with float datatype, matmul matches results with J.  Somehow double precision also matches.  
+low end GPUs are unlikely to support double precision floating point.  Although with float datatype, matmul matches results with J.  Somehow double precision also matches (likely due to J's tolerant comparisons).  
 There is a JIT compilation step that creates a noticeable (close to 1 second) delay on initial load of the library, and on the first use of any function. (on my system)
 
 You can benchmark matrix multiplications of any array sizes and device on loading arrayf_test.ijs.  example for cpu and opencl devices:
